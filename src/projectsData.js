@@ -1,22 +1,9 @@
-import dumaSuitesImg from './Duma-suites-website-preview-marswebz.png'
 import azureHavenImg from './Azure Haven Luxury Getaway Newsletter.png'
 import marsEstateImg from './Mars Estate Manager Workspace Dashboard.png'
 import crescentImg from './cresent-landing-page-view.png'
 
 
 export const PROJECTS = [
-  {
-    id: 'duma-suites',
-    tag: 'LUXURY HOSPITALITY WEBSITE',
-    title: 'Duma Suites',
-    description: 'A premium website experience showcasing luxury suites and penthouses in Watamu, located in the luxurious Ghepard Towers.',
-    image: dumaSuitesImg,
-    badges: ['Luxury Hospitality', 'Web Experience', 'Property Showcase'],
-    accentColor: '#f4b25f',
-    accentGlow: 'rgba(244,178,95,0.35)',
-    status: 'Live',
-    liveUrl: 'https://www.dumasuites.com',
-  },
   {
     id: 'crescent',
     tag: 'FREE PERIOD TRACKING APP · PHILANTHROPIC PROJECT',
